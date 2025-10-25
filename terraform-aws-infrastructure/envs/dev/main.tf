@@ -11,7 +11,6 @@ module "vpc" {
   enable_nat_gateway = var.enable_nat_gateway
   single_nat_gateway = var.single_nat_gateway
 
-  // Optional: set when you add EKS later to auto-tag subnets  tags = merge({
     Environment = "dev"
     Project     = "platform"
   }, var.tags)
