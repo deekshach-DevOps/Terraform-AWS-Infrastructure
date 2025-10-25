@@ -1,0 +1,9 @@
+// modules/bootstrap-state/outputs.tf
+
+output "bucket_name" {
+  value = aws_s3_bucket.state.bucket
+}
+
+output "dynamodb_lock_table" {
+  value = aws_dynamodb_table.locks.name
+}
