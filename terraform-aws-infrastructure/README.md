@@ -6,10 +6,6 @@ This repository provisions an AWS VPC with:
 - NAT Gateway (single or per-AZ)
 - Public & private route tables and associations
 
-**Scope:** Networking only (VPC and associated resources). No EKS content in this repo.
-
-\1
-
 ## Bootstrap remote state (run first)
 
 Use Terraform to create the S3 bucket and DynamoDB lock table (no console needed).
